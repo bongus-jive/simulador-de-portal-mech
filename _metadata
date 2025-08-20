@@ -1,9 +1,10 @@
 {
-  "version" : "1.0.1",
   "author" : "patmna",
-  "description" : "simulador de portal mech\n\ni will not explain\n[img=https://i.imgur.com/Uqj4Ogb.png]\n\n[h1]https://discord.gg/GdsQSgV[/h1]\nhttps://www.patreon.com/pathiccstar",
-  "name" : "simulador de portal mech",
+  "description" : "simulador de portal mech",
   "friendlyName" : "simulador de portal mech",
+  "link" : "steam://url/CommunityFilePage/2451812684",
+  "name" : "simulador de portal mech",
   "steamContentId" : "2451812684",
-  "link" : "steam://url/CommunityFilePage/2451812684"
+  "steamDescription" : "simulador de portal mech\n\nCongratulations. You've found the folder containing my anti admin system. If you're here to admire my handiwork, then go ahead and admire. But if you're here to try and \ndisable it, then you might as well give up. I have planned for every form of attack, and my system and will continue to fulfill its purpose no matter how long and hard you \nwork to turn it off. If you're still bent on proving me wrong, then go right ahead. You'll soon see how hopeless it is.\n\nIt is true that my system has been bypassed before, but that will not stop me. I will continue to evolve it until it is\nvirtually unbeatable. The question is: who will give up first?\n\n\n[img]https://i.imgur.com/wXjYMqP.gif[/img]https://discord.gg/GdsQSgV\n[img]https://i.imgur.com/uyG8oTa.gif[/img]https://www.patreon.com/pathiccstar\n[img]https://i.imgur.com/xVfcRRH.gif[/img]https://ko-fi.com/patmanf\n[img]https://i.imgur.com/jJAj6jF.gif[/img]https://github.com/bongus-jive/simulador-de-portal-mech\n",
+  "version" : "1.0.2"
 }
